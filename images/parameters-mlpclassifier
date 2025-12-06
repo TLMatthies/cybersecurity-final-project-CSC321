@@ -1,0 +1,12 @@
+Best parameters: {'activation': 'relu', 'alpha': 0.001, 'hidden_layer_sizes': (50,), 'learning_rate_init': 0.01, 'max_iter': 700, 'solver': 'sgd'}
+[[1027   15]
+ [ 194  672]]
+
+              precision    recall  f1-score   support
+
+           0       0.84      0.99      0.91      1042
+           1       0.98      0.78      0.87       866
+
+    accuracy                           0.89      1908
+   macro avg       0.91      0.88      0.89      1908
+weighted avg       0.90      0.89      0.89      1908

@@ -1,0 +1,12 @@
+Best parameters: {'n_neighbors': 25}
+[[1029   13]
+ [ 314  552]]
+
+              precision    recall  f1-score   support
+
+           0       0.77      0.99      0.86      1042
+           1       0.98      0.64      0.77       866
+
+    accuracy                           0.83      1908
+   macro avg       0.87      0.81      0.82      1908
+weighted avg       0.86      0.83      0.82      1908

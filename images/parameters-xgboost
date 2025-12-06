@@ -1,0 +1,12 @@
+Best parameters: {'colsample_bytree': 0.6, 'gamma': 1, 'learning_rate': 0.05, 'max_depth': 4, 'min_child_weight': 1, 'n_estimators': 400, 'subsample': 0.8, 'tree_method': 'hist'}
+[[1040    2]
+ [ 198  668]]
+
+              precision    recall  f1-score   support
+
+           0       0.84      1.00      0.91      1042
+           1       1.00      0.77      0.87       866
+
+    accuracy                           0.90      1908
+   macro avg       0.92      0.88      0.89      1908
+weighted avg       0.91      0.90      0.89      1908

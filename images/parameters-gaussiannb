@@ -1,0 +1,12 @@
+Best parameters: {'var_smoothing': 1e-09}
+[[973  69]
+ [274 592]]
+
+              precision    recall  f1-score   support
+
+           0       0.78      0.93      0.85      1042
+           1       0.90      0.68      0.78       866
+
+    accuracy                           0.82      1908
+   macro avg       0.84      0.81      0.81      1908
+weighted avg       0.83      0.82      0.82      1908
